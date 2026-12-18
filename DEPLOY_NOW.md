@@ -46,7 +46,7 @@ npm install -g @railway/cli
 
 ### Set Environment Variable:
 ```bash
-export RAILWAY_TOKEN="8c7aa644-15b5-4ac1-9cf1-9125486e216a"
+export RAILWAY_TOKEN="<your Railway token>"
 ```
 
 ### Link and Deploy:
