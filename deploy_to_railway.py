@@ -10,7 +10,7 @@ import subprocess
 import json
 
 # Railway configuration
-RAILWAY_TOKEN = "8c7aa644-15b5-4ac1-9cf1-9125486e216a"
+RAILWAY_TOKEN = os.environ.get("RAILWAY_TOKEN", "")  # never commit a token here
 RAILWAY_PROJECT_ID = "f53ac83d-1ad4-4f42-bda6-9b7834b0881f"
 
 def print_header(text):
@@ -177,7 +177,7 @@ def main():
     """Main execution"""
     print_header("🚂 RAILWAY DEPLOYMENT - ACCOMMODATION FINDER")
 
-    print(f"Railway Token: {RAILWAY_TOKEN[:20]}...")
+    print(f"Railway Token: {'set' if RAILWAY_TOKEN else 'NOT SET (export RAILWAY_TOKEN first)'}")
     print(f"Project ID: {RAILWAY_PROJECT_ID}")
 
     # Step 1: Check prerequisites
