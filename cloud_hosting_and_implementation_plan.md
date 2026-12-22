@@ -1,5 +1,7 @@
 # Cloud Hosting Recommendations & Claude Code Implementation Plan
 
+> **History (marked 2026-12-22). Do not follow.** This is the first plan, written before the tool was built as a single page. See [`README.md`](README.md).
+
 ## Best Cloud Hosting Options (Ranked by Cost-Effectiveness)
 
 ### 1. **Railway.app** (RECOMMENDED for your use case)

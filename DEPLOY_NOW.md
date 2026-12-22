@@ -1,5 +1,7 @@
 # 🚀 Deploy to Railway NOW - Quick Guide
 
+> **History (marked 2026-12-22). Do not follow.** This is for the earlier web service, which the page does not use. It says no database is needed, but `app.py` needs PostgreSQL. See [`README.md`](README.md).
+
 ## Your Railway Details
 - **Project ID**: `f53ac83d-1ad4-4f42-bda6-9b7834b0881f`
 - **Project Dashboard**: https://railway.app/project/f53ac83d-1ad4-4f42-bda6-9b7834b0881f
