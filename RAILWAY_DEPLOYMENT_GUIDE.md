@@ -1,5 +1,7 @@
 # 🚂 Railway Deployment Guide for Accommodations Finder
 
+> **History (marked 2026-12-22). Do not follow.** This is for the earlier web service, which the page does not use. See [`README.md`](README.md).
+
 ## Prerequisites
 - GitHub account (for code repository)
 - Railway account (sign up at railway.app)

@@ -1,5 +1,7 @@
 # Complete Implementation Plan for Your Accommodation Finder
 
+> **History (marked 2026-12-22). Do not follow.** The tool was built in November 2025. The counts, the repository name and the "still to do" steps below are out of date. See [`README.md`](README.md).
+
 ## What You Have Now
 
 All files are in `/mnt/user-data/outputs/github_data/`

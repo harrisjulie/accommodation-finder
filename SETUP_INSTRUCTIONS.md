@@ -1,5 +1,7 @@
 # GitHub Setup Instructions for harrisjulie/accommodation_finder
 
+> **History (marked 2026-12-22). Do not follow.** The setup is done, the repository is now `accommodation-finder`, and there is no `data/` folder. See [`README.md`](README.md).
+
 ## Step 1: Upload the Data Files
 
 1. Go to: https://github.com/harrisjulie/accommodation_finder
